@@ -68,7 +68,11 @@ RandomForest с настроенным порогом (0.2) показал Recal
 
 🚀 Как запустить
 Клонируйте репозиторий:
+
 git clone https://github.com/your-username/student-depression-prediction.git
+
 Установите зависимости:
+
 pip install -r requirements.txt
+
 Запустите Jupyter Notebook main2.ipynb.
