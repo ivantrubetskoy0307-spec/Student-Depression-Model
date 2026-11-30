@@ -67,6 +67,7 @@ RandomForest с настроенным порогом (0.2) показал Recal
 Низкая успеваемость (CGPA).
 
 🚀 Как запустить
+
 Клонируйте репозиторий:
 
 git clone https://github.com/your-username/student-depression-prediction.git
